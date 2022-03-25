@@ -13,7 +13,7 @@ ACCOUNT: rodrigo95
 
 Docker BUILD
 
-`docker build -t NAME:v1 -f PATHDOCKERFILE .`
+`docker build -t NAME:VERSION -f PATHDOCKERFILE .`
 
 Docker TAG
 
