@@ -9,9 +9,11 @@
 ### Commandes pour kubernetes
 
 `kubectl create -f NAMEFILE`
+
 `kubectl delete -f NAMEFILE`
+
 `kubectl apply -f NAMEFILE`
 
 EXEMPLE:
 
-``kubectl create -f ingress.yml`
+`kubectl create -f ingress.yml`
