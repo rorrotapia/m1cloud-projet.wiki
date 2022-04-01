@@ -16,6 +16,11 @@ A REMPLACER LE NAMESPACE
 
 `kubectl apply -f NAMEFILE`
 
+### Installation CERT MANAGER (HTTPS)
+
+`kubectl create namespace cert-manager`
+`helm install cert-manager jetstack/cert-manager --namespace cert-manager --create-namespace --version v1.3.1 --set installCRDs=true`
+
 EXEMPLE:
 
 `kubectl create -f ingress.yml`
